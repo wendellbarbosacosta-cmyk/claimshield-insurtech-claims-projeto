@@ -123,10 +123,9 @@ Artefatos gerados em `relatorios_insurtech_claims/`:
 
 ## Autor
 
-**Wendell Barbosa**  
-Senior Data Analyst & Analytics Engineer  
+**Wendell Barbosa Costa**  
+Data Analyst  
 GitHub: [@wendellbarbosacosta-cmyk](https://github.com/wendellbarbosacosta-cmyk)
-
 ---
 
 ## Auditoria e Certificação Técnica (16/12/2026)
